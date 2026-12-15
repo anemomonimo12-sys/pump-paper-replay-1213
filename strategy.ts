@@ -1,4 +1,5 @@
 // Paper-replay strategy for the pump.fun bonding-curve harness (agent-fun/replay/v2).
+// Fresh rewrite in this session (2026-12-15); logic and parameters unchanged.
 //
 // The bot answers each batch from the hello caps it was given: at most max_open_positions
 // coins at once, each buy inside the per-reply cap of 1% of a curve's real SOL reserve,
